@@ -77,3 +77,4 @@ Both contact and booking forms have JavaScript validation and send data to the b
 ## License
 
 This project is open source and available under the MIT License."# small-bussiness-website" 
+"# smallbussinesswebsite" 
